@@ -1,6 +1,6 @@
 {
-  "week": "2026-11-18",
-  "fetchedAt": "2026-11-18T15:39:25.597Z",
+  "week": "2026-11-25",
+  "fetchedAt": "2026-11-25T17:12:09.178Z",
   "vegetables": [
     {
       "name": "potato",
@@ -24,44 +24,44 @@
       "alternatives": []
     },
     {
-      "name": "cabbage",
-      "original": "cabbage",
+      "name": "kale",
+      "original": "kale",
       "origin": "Grown by us",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "cavolo nero",
-      "original": "cavalo nero",
+      "name": "brussels sprouts",
+      "original": "brussels sprouts",
       "origin": "Grown by us",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "leek",
-      "original": "leek",
+      "name": "sweet potato",
+      "original": "sweet potato",
       "origin": "UK",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "swede",
-      "original": "swede",
+      "name": "salad bag",
+      "original": "salad bag",
       "origin": "Grown by us",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "elephant garlic",
-      "original": "elephant garlic",
+      "name": "white cabbage",
+      "original": "white cabbage",
       "origin": "Grown by us",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "celeriac",
-      "original": "celeriac",
-      "origin": "Grown by us",
+      "name": "parsnip",
+      "original": "parsnip",
+      "origin": "UK",
       "quantity": null,
       "alternatives": []
     }
