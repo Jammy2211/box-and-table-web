@@ -1,6 +1,6 @@
 {
-  "week": "2026-11-25",
-  "fetchedAt": "2026-11-25T17:12:09.178Z",
+  "week": "2026-12-02",
+  "fetchedAt": "2026-12-03T07:17:29.410Z",
   "vegetables": [
     {
       "name": "potato",
@@ -24,44 +24,44 @@
       "alternatives": []
     },
     {
-      "name": "kale",
-      "original": "kale",
+      "name": "beetroot",
+      "original": "beetroot",
       "origin": "Grown by us",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "brussels sprouts",
-      "original": "brussels sprouts",
+      "name": "squash",
+      "original": "squash",
       "origin": "Grown by us",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "sweet potato",
-      "original": "sweet potato",
+      "name": "jerusalem artichoke",
+      "original": "jerusalem artichoke",
+      "origin": "Grown by us",
+      "quantity": null,
+      "alternatives": []
+    },
+    {
+      "name": "leek",
+      "original": "leek",
       "origin": "UK",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "salad bag",
-      "original": "salad bag",
+      "name": "cabbage",
+      "original": "cabbage",
       "origin": "Grown by us",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "white cabbage",
-      "original": "white cabbage",
+      "name": "chilli",
+      "original": "chilli peppers",
       "origin": "Grown by us",
-      "quantity": null,
-      "alternatives": []
-    },
-    {
-      "name": "parsnip",
-      "original": "parsnip",
-      "origin": "UK",
       "quantity": null,
       "alternatives": []
     }
@@ -110,8 +110,8 @@
       "alternatives": []
     },
     {
-      "name": "mango",
-      "original": "Mango",
+      "name": "pomegranate",
+      "original": "Pomegranate",
       "origin": "Spain",
       "quantity": null,
       "alternatives": []
