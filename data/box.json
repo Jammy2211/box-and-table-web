@@ -1,6 +1,6 @@
 {
-  "week": "2026-12-02",
-  "fetchedAt": "2026-12-03T07:17:29.410Z",
+  "week": "2026-12-09",
+  "fetchedAt": "2026-12-09T20:56:13.973Z",
   "vegetables": [
     {
       "name": "potato",
@@ -24,43 +24,36 @@
       "alternatives": []
     },
     {
-      "name": "beetroot",
-      "original": "beetroot",
+      "name": "parsnip",
+      "original": "parsnip",
+      "origin": "North Yorks",
+      "quantity": null,
+      "alternatives": []
+    },
+    {
+      "name": "cavolo nero",
+      "original": "cavalo nero",
+      "origin": "North Yorks",
+      "quantity": null,
+      "alternatives": []
+    },
+    {
+      "name": "white cabbage",
+      "original": "white cabbage",
       "origin": "Grown by us",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "squash",
-      "original": "squash",
-      "origin": "Grown by us",
+      "name": "celery",
+      "original": "celery",
+      "origin": "Spain",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "jerusalem artichoke",
-      "original": "jerusalem artichoke",
-      "origin": "Grown by us",
-      "quantity": null,
-      "alternatives": []
-    },
-    {
-      "name": "leek",
-      "original": "leek",
-      "origin": "UK",
-      "quantity": null,
-      "alternatives": []
-    },
-    {
-      "name": "cabbage",
-      "original": "cabbage",
-      "origin": "Grown by us",
-      "quantity": null,
-      "alternatives": []
-    },
-    {
-      "name": "chilli",
-      "original": "chilli peppers",
+      "name": "swede",
+      "original": "swede",
       "origin": "Grown by us",
       "quantity": null,
       "alternatives": []
