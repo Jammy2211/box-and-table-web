@@ -1,6 +1,6 @@
 {
-  "week": "2026-12-09",
-  "fetchedAt": "2026-12-09T20:56:13.973Z",
+  "week": "2026-12-16",
+  "fetchedAt": "2026-12-16T17:13:38.998Z",
   "vegetables": [
     {
       "name": "potato",
@@ -24,37 +24,37 @@
       "alternatives": []
     },
     {
-      "name": "parsnip",
-      "original": "parsnip",
-      "origin": "North Yorks",
-      "quantity": null,
-      "alternatives": []
-    },
-    {
-      "name": "cavolo nero",
-      "original": "cavalo nero",
-      "origin": "North Yorks",
-      "quantity": null,
-      "alternatives": []
-    },
-    {
-      "name": "white cabbage",
-      "original": "white cabbage",
+      "name": "celeriac",
+      "original": "celeriac",
       "origin": "Grown by us",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "celery",
-      "original": "celery",
+      "name": "cabbage",
+      "original": "cabbage",
+      "origin": "Grown by us",
+      "quantity": null,
+      "alternatives": []
+    },
+    {
+      "name": "squash",
+      "original": "squash",
+      "origin": "Grown by us",
+      "quantity": null,
+      "alternatives": []
+    },
+    {
+      "name": "sweet potato",
+      "original": "sweet potato",
       "origin": "Spain",
       "quantity": null,
       "alternatives": []
     },
     {
-      "name": "swede",
-      "original": "swede",
-      "origin": "Grown by us",
+      "name": "leek",
+      "original": "leek",
+      "origin": "UK",
       "quantity": null,
       "alternatives": []
     }
